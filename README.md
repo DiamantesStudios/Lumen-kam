@@ -1,9 +1,10 @@
 # Lumen-kam
-LumenKam
+#LumenKam
 
 LumenKam is an advanced Android camera application built to push the boundaries of mobile photography and videography. Combining computational photography, intelligent camera detection, and modern image processing, LumenKam aims to deliver a premium camera experience with powerful creative tools.
 
-Features
+
+##Features
 
 - EIS (Electronic Image Stabilization) – Smoother, more stable video recording.
 - Horizon Lock – Keeps footage level, even while the device rotates.
